@@ -1,5 +1,5 @@
 What's included:
-1) 2 Page Summary on creating the 4-State Simple Mixed Strategy Model
+1) 2 Page Summary on creating the 4-State Simple Mixed Strategy Model tailored to each Pitcher's pitch cloud vs specific batter tendencies
 2) Top 30 Worst Pitch Mixers in MLB and AAA, potential acquisition targets...this also has data on most exploitable hitters
 3) Rays-specific pitch mix scouting reports
 4) Post-Game Analysis for 2 Griffin Jax games
